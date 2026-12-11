@@ -2,3 +2,6 @@ __pycache__/
 ra/
 site/
 .link-anh
+
+# file trùng do tải về 2 lần
+so/* (1).json
