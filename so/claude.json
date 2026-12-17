@@ -1,1 +1,1 @@
-{"rate_limits": {"five_hour": {"used_percentage": 1.0, "resets_at": 1797491400}, "seven_day": {"used_percentage": 68.0, "resets_at": 1797616800}}, "luc": 1797473705}
+{"rate_limits": {"five_hour": {"used_percentage": 3.0, "resets_at": 1797491400}, "seven_day": {"used_percentage": 68.0, "resets_at": 1797616800}}, "luc": 1797474606}
