@@ -19,3 +19,6 @@ Nhà duy nhất của luật dự án này. Bộ Não (`01_Tien_Do_Du_An.md` m�
 2. **2 khung hạn mức (Claude & Antigravity):** Phiên 5 giờ + Tuần này (% đã dùng, thanh tiến độ, giờ/ngày làm mới). `≥ 80%` → nền đen "sắp hết". Số cũ `> 3 giờ` → mờ + "số cũ".
 3. **Khung mèo (`ve/meo/`):** 5 biểu cảm chọn theo **Claude · Phiên 5 giờ** + câu thoại chữa lành xoay vòng mỗi 15 phút (`hoi`, `gian`, `toi`, `ban`, `tim`).
 4. **Ban đêm (`23:00–07:00`):** màn ngủ "Ngủ ngon~" với `ve/meo/ngu.png`.
+
+## Bài học (chuyển từ Bộ Não `08`, 22/12)
+- GitHub Pages `deploy-pages` ở job riêng sau upload; `claude auth status` không làm mới `accessToken` trong Keychain → phải tự đổi qua OAuth `refresh_token`.
