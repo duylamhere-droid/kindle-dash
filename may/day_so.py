@@ -149,7 +149,9 @@ def day(ten, du_lieu, cache):
     path = f"repos/{REPO}/contents/so/{ten}"
     sha = subprocess.run(["gh", "api", path, "--jq", ".sha"], capture_output=True, text=True, **_NO_WIN).stdout.strip()
     noi_dung = base64.b64encode(json.dumps(du_lieu).encode()).decode()
-    args = ["gh", "api", "-X", "PUT", path, "-f", f"message=so: {ten}", "-f", f"content={noi_dung}", "--silent"]
+    args = ["gh", "api", "-X", "PUT", path, "-f", f"message=so: {ten}", "-f", f"content={noi_dung}", "--silent",
+            # repo công khai: không để GitHub lấy email thật của tài khoản làm tác giả
+            "-f", "committer[name]=duylamhere-droid", "-f", "committer[email]=duylamhere-droid@users.noreply.github.com"]
     if sha:
         args += ["-f", f"sha={sha}"]
     if subprocess.run(args, **_NO_WIN).returncode == 0:
